@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LinguaConnect</title>
+
+    <link rel="stylesheet" href="../cssFile/globalStyles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <a href="../index.html" class="logo">
+            LinguaConnect
+        </a>
+
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+
+            <li><a href="services.html">Courses</a></li>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li>
+                <a href="signup.html">
+                    <button class="sm-button">
+                        Sign Up
+                    </button>
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- DASHBOARD -->
+
+    <div class="page">
+
+        <!-- HEADER -->
+
+        <div class="dashboard-header">
+
+            <h1>
+                Stock Management Dashboard
+            </h1>
+
+            <p>
+                Manage all products, inventory, and stock records easily.
+            </p>
+
+        </div>
+
+        <!-- CARDS -->
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    📦
+                </div>
+
+                <h2>
+                    View All Stock
+                </h2>
+
+                <p>
+                    Check complete inventory and stock details.
+                </p>
+
+                <button class="sm-button">
+                    View Stock
+                </button>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    ➕
+                </div>
+
+                <h2>
+                    Insert New Stock
+                </h2>
+
+                <p>
+                    Add new products into inventory records.
+                </p>
+
+                <button class="sm-button">
+                    Add Stock
+                </button>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    ✏️
+                </div>
+
+                <h2>
+                    Update Stock
+                </h2>
+
+                <p>
+                    Edit product quantity, names, and prices.
+                </p>
+
+                <button class="sm-button">
+                    Update
+                </button>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <div class="card-icon">
+                    🗑️
+                </div>
+
+                <h2>
+                    Delete Stock
+                </h2>
+
+                <p>
+                    Remove old or unavailable stock products.
+                </p>
+
+                <button class="sm-button border-button">
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- SEARCH SECTION -->
+
+        <div class="search-section">
+
+            <input type="text"
+                   placeholder="Search Product"
+                   class="search-input">
+
+            <select class="search-select">
+
+                <option>Electronics</option>
+
+                <option>Clothing</option>
+
+                <option>Food</option>
+
+                <option>Books</option>
+
+            </select>
+
+            <button class="sm-button">
+                Search
+            </button>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-container">
+
+            <div class="stats-box">
+
+                <h2>450</h2>
+
+                <p>Total Products</p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <h2>120</h2>
+
+                <p>Available Stock</p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <h2>35</h2>
+
+                <p>Low Stock</p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <h2>15</h2>
+
+                <p>Out of Stock</p>
+
+            </div>
+
+        </div>
+
+        <!-- GRAPH SECTION -->
+
+        <div class="graph-section">
+
+            <h2>
+                Stock Database Records
+            </h2>
+
+            <div class="graph-container">
+
+                <div class="graph-box">
+
+                    <div class="graph-bar electronics"></div>
+
+                    <p>Electronics</p>
+
+                </div>
+
+                <div class="graph-box">
+
+                    <div class="graph-bar clothing"></div>
+
+                    <p>Clothing</p>
+
+                </div>
+
+                <div class="graph-box">
+
+                    <div class="graph-bar food"></div>
+
+                    <p>Food</p>
+
+                </div>
+
+                <div class="graph-box">
+
+                    <div class="graph-bar books"></div>
+
+                    <p>Books</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TABLE -->
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Product</th>
+
+                        <th>Category</th>
+
+                        <th>Quantity</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Laptop</td>
+
+                        <td>Electronics</td>
+
+                        <td>45</td>
+
+                        <td>Available</td>
+
+                        <td>
+                            <button class="sm-button">
+                                Manage
+                            </button>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>T-Shirt</td>
+
+                        <td>Clothing</td>
+
+                        <td>20</td>
+
+                        <td>Low Stock</td>
+
+                        <td>
+                            <button class="sm-button">
+                                Manage
+                            </button>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Rice Bags</td>
+
+                        <td>Food</td>
+
+                        <td>0</td>
+
+                        <td>Out of Stock</td>
+
+                        <td>
+                            <button class="sm-button border-button">
+                                Update
+                            </button>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="quick-links">
+
+            <h2>
+                Quick Links
+            </h2>
+
+            <div class="links-container">
+
+                <a href="#">
+                    Manage Orders
+                </a>
+
+                <a href="#">
+                    Sales Report
+                </a>
+
+                <a href="#">
+                    Supplier Details
+                </a>
+
+                <a href="#">
+                    Inventory Settings
+                </a>
+
+                <a href="#">
+                    Customer Records
+                </a>
+
+                <a href="#">
+                    Analytics
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- NOTIFICATIONS -->
+
+        <div class="notification-box">
+
+            <h2>
+                Recent Notifications
+            </h2>
+
+            <ul>
+
+                <li>
+                    New stock added successfully.
+                </li>
+
+                <li>
+                    5 items are running low in inventory.
+                </li>
+
+                <li>
+                    Monthly stock report generated.
+                </li>
+
+                <li>
+                    3 products are currently out of stock.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+
+                <h2>
+                    LinguaConnect
+                </h2>
+
+                <p>
+                    Smart stock and inventory management dashboard.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h2>
+                    Quick Links
+                </h2>
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="services.html">
+                    Courses
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+        <p>
+            &copy; 2026 LinguaConnect. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
